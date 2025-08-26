@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanul Mittal - Portfolio</title>
+    <meta name="description" content="Software Developer & Problem Solver - Portfolio showcasing projects in Computer Vision, Cybersecurity, and Web Development">
+    <meta name="author" content="Tanul Mittal">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <style>
+        .gradient-text {
+            background: linear-gradient(to right, #2563eb, #4f46e5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: #bfdbfe;
+        }
+        
+        .icon-container {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover .icon-container {
+            background-color: #dbeafe;
+        }
+        
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            border-radius: 9999px;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+        
+        .badge-secondary {
+            background-color: #f1f5f9;
+            color: #475569;
+        }
+        
+        .badge-outline {
+            border: 1px solid #e2e8f0;
+            background-color: transparent;
+            color: #475569;
+            transition: all 0.3s ease;
+        }
+        
+        .badge-outline:hover {
+            background-color: #eff6ff;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.15s ease;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        
+        .btn-primary {
+            background-color: #0f172a;
+            color: white;
+            padding: 0.5rem 1rem;
+        }
+        
+        .btn-primary:hover {
+            background-color: #1e293b;
+        }
+        
+        .btn-outline {
+            border: 1px solid #e2e8f0;
+            background-color: transparent;
+            color: #0f172a;
+            padding: 0.5rem 1rem;
+        }
+        
+        .btn-outline:hover {
+            background-color: #f8fafc;
+        }
+        
+        .btn-sm {
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+        }
+        
+        .btn-lg {
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+        }
+        
+        .card {
+            background-color: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .animate-in {
+            animation: fadeInUp 0.7s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .icon {
+            width: 1rem;
+            height: 1rem;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+        
+        .icon-lg {
+            width: 1.25rem;
+            height: 1.25rem;
+        }
+        
+        .icon-xl {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
+    <!-- Header -->
+    <header class="container mx-auto px-6 py-8">
+        <nav class="flex justify-between items-center">
+            <h1 class="text-2xl font-bold gradient-text">Tanul Mittal</h1>
+            <div class="flex gap-4">
+                <a href="https://github.com/Tanul-Mittal" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                    <i data-lucide="github" class="icon mr-2"></i>
+                    GitHub
+                </a>
+                <a href="/cdn-cgi/l/email-protection#d8acb9b6adb4b5b1acacb9b498bda0b9b5a8b4bdf6bbb7b5" class="btn btn-primary btn-sm">
+                    <i data-lucide="mail" class="icon mr-2"></i>
+                    Contact
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-6 py-16 text-center">
+        <div class="max-w-4xl mx-auto space-y-8">
+            <div class="space-y-4 animate-in">
+                <h2 class="text-5xl font-bold text-gray-900 leading-tight">
+                    Software Developer & 
+                    <span class="gradient-text">Problem Solver</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Passionate about creating innovative solutions in computer vision, cybersecurity, and web development. 
+                    Building tools that make technology more accessible and secure.
+                </p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-2">
+                <span class="badge badge-secondary">Full Stack Developer</span>
+                <span class="badge badge-secondary">Machine Learning</span>
+                <span class="badge badge-secondary">Computer Vision</span>
+                <span class="badge badge-secondary">Cybersecurity</span>
+                <span class="badge badge-secondary">Algorithm Design</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="container mx-auto px-6 py-16">
+        <div class="space-y-8">
+            <div class="text-center space-y-4">
+                <h3 class="text-3xl font-bold text-gray-900">Featured Projects</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    A collection of projects showcasing expertise in various domains from language processing to computer vision.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
+                <!-- Projects will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="container mx-auto px-6 py-16">
+        <div class="bg-white/50 rounded-2xl p-8 space-y-8">
+            <div class="text-center space-y-4">
+                <h3 class="text-3xl font-bold text-gray-900">Skills & Technologies</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Expertise across multiple programming languages and cutting-edge technologies.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="skills-grid">
+                <!-- Skills will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container mx-auto px-6 py-16">
+        <div class="text-center space-y-8">
+            <div class="space-y-4">
+                <h3 class="text-3xl font-bold text-gray-900">Let's Connect</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Always interested in collaborating on innovative projects and discussing new opportunities.
+                </p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://github.com/Tanul-Mittal" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                    <i data-lucide="github" class="icon-lg mr-2"></i>
+                    View GitHub Profile
+                </a>
+                <a href="/cdn-cgi/l/email-protection#6216030c170e0f0b1616030e22071a030f120e074c010d0f" class="btn btn-outline btn-lg">
+                    <i data-lucide="mail" class="icon-lg mr-2"></i>
+                    Send Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container mx-auto px-6 py-8 border-t">
+        <div class="text-center text-gray-600">
+            <p>&copy; 2024 Tanul Mittal. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Projects data
+        const projects = [
+            {
+                title: "Transpiler",
+                description: "Transpiler converting Hinglish code into executable C for accessibility.",
+                tech: ["Python", "Compiler Design", "Language Processing"],
+                icon: "code",
+                github: "https://github.com/Tanul-Mittal/Transpiler",
+                type: "Language Tool"
+            },
+            {
+                title: "Weather App",
+                description: "Interactive weather application with real-time data and intuitive user interface.",
+                tech: ["JavaScript", "Web APIs", "Frontend"],
+                icon: "globe",
+                github: "https://github.com/Tanul-Mittal/Weather-App",
+                type: "Web Application"
+            },
+            {
+                title: "VisionLock",
+                description: "Computer vision security system using advanced image processing techniques.",
+                tech: ["Python", "Computer Vision", "OpenCV", "Security"],
+                icon: "shield",
+                github: "https://github.com/Tanul-Mittal/VisionLock",
+                type: "Security System"
+            },
+            {
+                title: "Phishing URL Detection",
+                description: "Machine learning model to detect malicious URLs and protect users from phishing attacks.",
+                tech: ["Machine Learning", "Cybersecurity", "Python"],
+                icon: "shield",
+                github: "https://github.com/Tanul-Mittal/Phishing-URL-Detection",
+                type: "ML Security"
+            },
+            {
+                title: "Sorting Visualizer",
+                description: "Interactive visualization of various sorting algorithms with step-by-step animation.",
+                tech: ["JavaScript", "Algorithms", "Data Visualization"],
+                icon: "brain",
+                github: "https://github.com/Tanul-Mittal/Sorting-Visualizer",
+                type: "Educational Tool"
+            },
+            {
+                title: "Text Summarizer",
+                description: "NLP-powered text summarization tool for extracting key information from documents.",
+                tech: ["HTML", "NLP", "Text Processing"],
+                icon: "brain",
+                github: "https://github.com/Tanul-Mittal/Text-Summarizer-Project",
+                type: "NLP Tool"
+            },
+            {
+                title: "Time Table Generator",
+                description: "Automated scheduling system for generating optimized time tables and managing resources.",
+                tech: ["HTML", "Scheduling Algorithms", "Optimization"],
+                icon: "calendar",
+                github: "https://github.com/Tanul-Mittal/Time-Table-Generator",
+                type: "Automation Tool"
+            },
+            {
+                title: "Linked List Big Integer",
+                description: "Implementation of arbitrary precision arithmetic using linked list data structures in C.",
+                tech: ["C", "Data Structures", "Algorithms"],
+                icon: "link",
+                github: "https://github.com/Tanul-Mittal/Linked-List-Big-int",
+                type: "Data Structure"
+            }
+        ];
+
+        // Skills data
+        const skills = [
+            { category: "Programming Languages", items: ["Python", "JavaScript", "C", "HTML", "CSS"] },
+            { category: "Technologies & Frameworks", items: ["OpenCV", "Machine Learning", "NLP", "Web APIs", "Data Structures"] },
+            { category: "Domains", items: ["Computer Vision", "Cybersecurity", "Algorithm Visualization", "Compiler Design", "Web Development"] },
+            { category: "Tools & Concepts", items: ["Git", "GitHub", "Data Processing", "System Design", "Problem Solving"] }
+        ];
+
+        // Render projects
+        function renderProjects() {
+            const projectsGrid = document.getElementById('projects-grid');
+            projectsGrid.innerHTML = projects.map(project => `
+                <div class="card card-hover group">
+                    <div class="p-6 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="p-2 bg-blue-100 rounded-lg text-blue-600 icon-container">
+                                    <i data-lucide="${project.icon}" class="icon-xl"></i>
+                                </div>
+                                <span class="badge badge-outline text-xs">${project.type}</span>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-semibold text-gray-900">${project.title}</h4>
+                        <p class="text-sm text-gray-600 leading-relaxed">${project.description}</p>
+                        
+                        <div class="flex flex-wrap gap-2">
+                            ${project.tech.map(tech => 
+                                `<span class="badge badge-secondary text-xs">${tech}</span>`
+                            ).join('')}
+                        </div>
+                        
+                        <div class="flex gap-2">
+                            <a href="${project.github}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm flex-1">
+                                <i data-lucide="github" class="icon mr-2"></i>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Render skills
+        function renderSkills() {
+            const skillsGrid = document.getElementById('skills-grid');
+            skillsGrid.innerHTML = skills.map(skillGroup => `
+                <div class="card">
+                    <div class="p-6">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-4">${skillGroup.category}</h4>
+                        <div class="flex flex-wrap gap-2">
+                            ${skillGroup.items.map(skill => 
+                                `<span class="badge badge-outline">${skill}</span>`
+                            ).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProjects();
+            renderSkills();
+            
+            // Initialize Lucide icons
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
